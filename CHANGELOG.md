@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.1.1](https://github.com/gufranco/nisemono/compare/v1.1.0...v1.1.1) (2026-12-17)
+
+### Bug Fixes
+
+* **deps:** bump cross-spawn and semver ([d0c079b](https://github.com/gufranco/nisemono/commit/d0c079b6e284b89bd9d58e96e9720310928ac479))
+
 # [1.1.0](https://github.com/gufranco/nisemono/compare/v1.0.0...v1.1.0) (2026-11-12)
 
 
